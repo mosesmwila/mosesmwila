@@ -76,7 +76,6 @@ I enjoy working across the entire product lifecycle — from architecture and ba
 
 * AI-powered software development
 * Native iOS development
-* React Native
 * Distributed & scalable systems
 * SaaS architecture
 * Cloud infrastructure
