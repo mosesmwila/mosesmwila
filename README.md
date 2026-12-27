@@ -27,7 +27,7 @@ I'm a software engineer and entrepreneur from Zambia focused on building scalabl
 
 My work spans enterprise software, logistics technology, cloud infrastructure, SaaS platforms, automation, and AI.
 
-Through Zykar Solutions, I build and operate digital products designed to help African businesses manage, automate, and grow their operations.
+Through Zykar Solutions, I build and operate digital products—including **KwezaFlow**—designed to help African businesses organize, automate, and elevate how they operate.
 
 I enjoy working across the entire product lifecycle — from architecture and backend systems to APIs, infrastructure, user experiences, and deployment.
 
@@ -35,26 +35,26 @@ I enjoy working across the entire product lifecycle — from architecture and ba
 
 # 📦 Selected Work
 
-| Project                                  | What it is                                                                                                                                                             | Role                                         |
-| ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
-| **[Zykar](https://zykar.africa)** | Unified business platform bringing together business management, invoicing, payments, hosting, domains, email, and other digital business services into one ecosystem. | Founder • Product Architect • Lead Developer |
-| **[Hello54](https://hello54.com)**       | A digital platform for discovering, experiencing, and celebrating African culture, identity, stories, places, and people — a pivot and evolution of the original MuAfrica project.                                                                 | Founder • Software Engineer                  |
-| **[SealPath](https://sealpath.co.zm)**                             | Courier and logistics management platform with shipment tracking, fleet management, REST APIs, and React Native mobile applications.                                   | Software Architect • Full-Stack Developer    |
-| **Client Solutions**                     | Custom software, websites, automation systems, and digital infrastructure delivered for businesses across Zambia.                                                      | Full-Stack Developer                         |
+| Project                                    | What it is                                                                                                                                                                                                            | Role                                         |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |
+| **[KwezaFlow](https://kwezaflow.com)**     | Connected SaaS business platform helping businesses organize, operate, and grow — combining invoicing, CRM, accounting, payments, and ZRA Smart Invoice compliance with web and mobile apps.                          | Founder • Product Architect • Lead Developer |
+| **[Hello54](https://hello54.com)**         | A digital platform for discovering, experiencing, and celebrating African culture, identity, stories, places, and people — a pivot and evolution of the original MuAfrica project.                                    | Founder • Software Engineer                  |
+| **[SealPath](https://sealpath.co.zm)**     | Courier and logistics management platform with shipment tracking, fleet management, REST APIs, and React Native mobile applications.                                                                                  | Software Architect • Full-Stack Developer    |
+| **Client Solutions**                       | Custom software, websites, automation systems, and digital infrastructure delivered for businesses across Zambia.                                                                                                     | Full-Stack Developer                         |
 
 ---
 
 # 🏗 What I Build
 
-* Multi-tenant SaaS platforms
-* Business & ERP systems
-* Logistics & fleet management software
-* Payment and financial integrations
-* REST APIs & backend systems
-* Cloud infrastructure & deployment systems
-* Hosting & domain management platforms
-* Business automation
-* AI-powered applications
+- Multi-tenant SaaS platforms
+- Business & ERP systems
+- Logistics & fleet management software
+- Payment and financial integrations
+- REST APIs & backend systems
+- Cloud infrastructure & deployment systems
+- Hosting & domain management platforms
+- Business automation
+- AI-powered applications
 
 ---
 
@@ -70,15 +70,14 @@ I enjoy working across the entire product lifecycle — from architecture and ba
 
 # 🌱 Currently Exploring
 
-* AI-powered software development
-* Native iOS development
-* Distributed & scalable systems
-* SaaS architecture
-* Cloud infrastructure
-* Developer tooling & automation
+- AI-powered software development
+- Native iOS development
+- Distributed & scalable systems
+- SaaS architecture
+- Cloud infrastructure
+- Developer tooling & automation
 
 ---
-
 
 # 🤝 Let's Connect
 
@@ -88,9 +87,8 @@ I'm always interested in collaborating on exciting software projects, open-sourc
 
 🌍 **[Zykar Solutions](https://zykarsolutions.com)**
 
-🚀 **[Zykar](https://zykar.africa)**
+🚀 **[KwezaFlow](https://kwezaflow.com)**
 
 🌍 **[Hello54](https://hello54.com)**
 
-🔗 **[LinkedIn](https://www.linkedin.com/in/imosesmwila/)**
-
+🔗 **[LinkedIn](
