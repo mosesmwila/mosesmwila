@@ -91,4 +91,4 @@ I'm always interested in collaborating on exciting software projects, open-sourc
 
 🌍 **[Hello54](https://hello54.com)**
 
-🔗 **[LinkedIn](
+🔗 **[LinkedIn](https://zm.linkedin.com/in/imosesmwila)
